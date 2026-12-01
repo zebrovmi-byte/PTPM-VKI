@@ -1,3 +1,6 @@
+import sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import os
 import sys
 
@@ -53,5 +56,6 @@ class TestControllerIntegration(unittest.TestCase):
         self.assertEqual(result["type"], "равносторонний")
 
 if __name__ == "__main__": unittest.main()
+
 
 
